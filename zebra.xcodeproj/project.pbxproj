@@ -1,0 +1,238 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 42;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7D2EF58811153D6A00A10B0B /* glsl.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7D2EF58311153D6A00A10B0B /* glsl.cpp */; };
+		7D2EF58911153D6A00A10B0B /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7D2EF58511153D6A00A10B0B /* main.cpp */; };
+		7D2EF58A11153D6A00A10B0B /* Obj.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7D2EF58611153D6A00A10B0B /* Obj.cpp */; };
+		7D2EF58F11153D7700A10B0B /* Trackball.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7D2EF58D11153D7700A10B0B /* Trackball.cpp */; };
+		7D2EF5A511153DFA00A10B0B /* reflect.frag in Resources */ = {isa = PBXBuildFile; fileRef = 7D2EF59311153D9E00A10B0B /* reflect.frag */; };
+		7D2EF5A611153DFA00A10B0B /* reflect.vert in Resources */ = {isa = PBXBuildFile; fileRef = 7D2EF59411153D9E00A10B0B /* reflect.vert */; };
+		7D2EF5AB11153DFA00A10B0B /* bunny.obj in Resources */ = {isa = PBXBuildFile; fileRef = 7D2EF59211153D9E00A10B0B /* bunny.obj */; };
+		7D2EF5AC11153DFA00A10B0B /* room2nx.raw in Resources */ = {isa = PBXBuildFile; fileRef = 7D2EF59A11153D9E00A10B0B /* room2nx.raw */; };
+		7D2EF5AD11153DFA00A10B0B /* room2ny.raw in Resources */ = {isa = PBXBuildFile; fileRef = 7D2EF59C11153D9E00A10B0B /* room2ny.raw */; };
+		7D2EF5AE11153DFA00A10B0B /* room2nz.raw in Resources */ = {isa = PBXBuildFile; fileRef = 7D2EF59E11153D9E00A10B0B /* room2nz.raw */; };
+		7D2EF5AF11153DFA00A10B0B /* room2px.raw in Resources */ = {isa = PBXBuildFile; fileRef = 7D2EF5A011153D9E00A10B0B /* room2px.raw */; };
+		7D2EF5B011153DFA00A10B0B /* room2py.raw in Resources */ = {isa = PBXBuildFile; fileRef = 7D2EF5A211153D9E00A10B0B /* room2py.raw */; };
+		7D2EF5B111153DFA00A10B0B /* room2pz.raw in Resources */ = {isa = PBXBuildFile; fileRef = 7D2EF5A411153D9E00A10B0B /* room2pz.raw */; };
+		7D7373310FEC8CAF00CD26D5 /* GLUT.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7D7373300FEC8CAF00CD26D5 /* GLUT.framework */; };
+		7D7373350FEC8CBA00CD26D5 /* OpenGL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7D7373340FEC8CBA00CD26D5 /* OpenGL.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		7D2EF58311153D6A00A10B0B /* glsl.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = glsl.cpp; sourceTree = "<group>"; };
+		7D2EF58411153D6A00A10B0B /* glsl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = glsl.h; sourceTree = "<group>"; };
+		7D2EF58511153D6A00A10B0B /* main.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
+		7D2EF58611153D6A00A10B0B /* Obj.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Obj.cpp; sourceTree = "<group>"; };
+		7D2EF58711153D6A00A10B0B /* Obj.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Obj.h; sourceTree = "<group>"; };
+		7D2EF58D11153D7700A10B0B /* Trackball.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Trackball.cpp; sourceTree = "<group>"; };
+		7D2EF58E11153D7700A10B0B /* Trackball.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Trackball.h; sourceTree = "<group>"; };
+		7D2EF59211153D9E00A10B0B /* bunny.obj */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = bunny.obj; sourceTree = "<group>"; };
+		7D2EF59311153D9E00A10B0B /* reflect.frag */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.glsl; path = reflect.frag; sourceTree = "<group>"; };
+		7D2EF59411153D9E00A10B0B /* reflect.vert */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.glsl; path = reflect.vert; sourceTree = "<group>"; };
+		7D2EF59A11153D9E00A10B0B /* room2nx.raw */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = room2nx.raw; sourceTree = "<group>"; };
+		7D2EF59C11153D9E00A10B0B /* room2ny.raw */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = room2ny.raw; sourceTree = "<group>"; };
+		7D2EF59E11153D9E00A10B0B /* room2nz.raw */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = room2nz.raw; sourceTree = "<group>"; };
+		7D2EF5A011153D9E00A10B0B /* room2px.raw */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = room2px.raw; sourceTree = "<group>"; };
+		7D2EF5A211153D9E00A10B0B /* room2py.raw */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = room2py.raw; sourceTree = "<group>"; };
+		7D2EF5A411153D9E00A10B0B /* room2pz.raw */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = room2pz.raw; sourceTree = "<group>"; };
+		7D7373290FEC860400CD26D5 /* zebra.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = zebra.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D73732C0FEC860400CD26D5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7D7373300FEC8CAF00CD26D5 /* GLUT.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GLUT.framework; path = /System/Library/Frameworks/GLUT.framework; sourceTree = "<absolute>"; };
+		7D7373340FEC8CBA00CD26D5 /* OpenGL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGL.framework; path = /System/Library/Frameworks/OpenGL.framework; sourceTree = "<absolute>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7D7373270FEC860400CD26D5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D7373310FEC8CAF00CD26D5 /* GLUT.framework in Frameworks */,
+				7D7373350FEC8CBA00CD26D5 /* OpenGL.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7D73731A0FEC85D400CD26D5 = {
+			isa = PBXGroup;
+			children = (
+				7D2EF58511153D6A00A10B0B /* main.cpp */,
+				7D2EF58311153D6A00A10B0B /* glsl.cpp */,
+				7D2EF58411153D6A00A10B0B /* glsl.h */,
+				7D2EF58611153D6A00A10B0B /* Obj.cpp */,
+				7D2EF58711153D6A00A10B0B /* Obj.h */,
+				7D2EF58D11153D7700A10B0B /* Trackball.cpp */,
+				7D2EF58E11153D7700A10B0B /* Trackball.h */,
+				7D2EF59311153D9E00A10B0B /* reflect.frag */,
+				7D2EF59411153D9E00A10B0B /* reflect.vert */,
+				7D2EF59211153D9E00A10B0B /* bunny.obj */,
+				7D2EF59A11153D9E00A10B0B /* room2nx.raw */,
+				7D2EF59C11153D9E00A10B0B /* room2ny.raw */,
+				7D2EF59E11153D9E00A10B0B /* room2nz.raw */,
+				7D2EF5A011153D9E00A10B0B /* room2px.raw */,
+				7D2EF5A211153D9E00A10B0B /* room2py.raw */,
+				7D2EF5A411153D9E00A10B0B /* room2pz.raw */,
+				7D7373340FEC8CBA00CD26D5 /* OpenGL.framework */,
+				7D7373300FEC8CAF00CD26D5 /* GLUT.framework */,
+				7D73732A0FEC860400CD26D5 /* Products */,
+				7D73732C0FEC860400CD26D5 /* Info.plist */,
+			);
+			sourceTree = "<group>";
+		};
+		7D73732A0FEC860400CD26D5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7D7373290FEC860400CD26D5 /* zebra.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7D7373280FEC860400CD26D5 /* zebra */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7D73732F0FEC860500CD26D5 /* Build configuration list for PBXNativeTarget "zebra" */;
+			buildPhases = (
+				7D7373250FEC860400CD26D5 /* Resources */,
+				7D7373260FEC860400CD26D5 /* Sources */,
+				7D7373270FEC860400CD26D5 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = zebra;
+			productName = zebra;
+			productReference = 7D7373290FEC860400CD26D5 /* zebra.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7D73731C0FEC85D400CD26D5 /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = 7D73731F0FEC85D400CD26D5 /* Build configuration list for PBXProject "zebra" */;
+			compatibilityVersion = "Xcode 2.4";
+			hasScannedForEncodings = 0;
+			mainGroup = 7D73731A0FEC85D400CD26D5;
+			productRefGroup = 7D73732A0FEC860400CD26D5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7D7373280FEC860400CD26D5 /* zebra */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7D7373250FEC860400CD26D5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D2EF5A511153DFA00A10B0B /* reflect.frag in Resources */,
+				7D2EF5A611153DFA00A10B0B /* reflect.vert in Resources */,
+				7D2EF5AB11153DFA00A10B0B /* bunny.obj in Resources */,
+				7D2EF5AC11153DFA00A10B0B /* room2nx.raw in Resources */,
+				7D2EF5AD11153DFA00A10B0B /* room2ny.raw in Resources */,
+				7D2EF5AE11153DFA00A10B0B /* room2nz.raw in Resources */,
+				7D2EF5AF11153DFA00A10B0B /* room2px.raw in Resources */,
+				7D2EF5B011153DFA00A10B0B /* room2py.raw in Resources */,
+				7D2EF5B111153DFA00A10B0B /* room2pz.raw in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7D7373260FEC860400CD26D5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D2EF58811153D6A00A10B0B /* glsl.cpp in Sources */,
+				7D2EF58911153D6A00A10B0B /* main.cpp in Sources */,
+				7D2EF58A11153D6A00A10B0B /* Obj.cpp in Sources */,
+				7D2EF58F11153D7700A10B0B /* Trackball.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		7D73731D0FEC85D400CD26D5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+		7D73731E0FEC85D400CD26D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = YES;
+			};
+			name = Release;
+		};
+		7D73732D0FEC860500CD26D5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "$(HOME)/Applications";
+				OTHER_LDFLAGS = "";
+				PREBINDING = NO;
+				PRODUCT_NAME = zebra;
+			};
+			name = Debug;
+		};
+		7D73732E0FEC860500CD26D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "$(HOME)/Applications";
+				OTHER_LDFLAGS = "";
+				PREBINDING = NO;
+				PRODUCT_NAME = zebra;
+				ZERO_LINK = NO;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7D73731F0FEC85D400CD26D5 /* Build configuration list for PBXProject "zebra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D73731D0FEC85D400CD26D5 /* Debug */,
+				7D73731E0FEC85D400CD26D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7D73732F0FEC860500CD26D5 /* Build configuration list for PBXNativeTarget "zebra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D73732D0FEC860500CD26D5 /* Debug */,
+				7D73732E0FEC860500CD26D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7D73731C0FEC85D400CD26D5 /* Project object */;
+}
