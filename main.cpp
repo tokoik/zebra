@@ -26,7 +26,7 @@ static GLuint shader;
 */
 #include "Trackball.h"
 static Trackball *tb1, *tb2;
-static int btn;
+static int btn = -1;
 
 /*
 ** OBJ ファイル
